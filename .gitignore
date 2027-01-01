@@ -1,0 +1,5 @@
+bin/
+*.svg
+*.out
+coverage.txt
+.DS_Store
